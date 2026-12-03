@@ -60,7 +60,7 @@ Two open datasets from the [City of Winnipeg Open Data Portal](https://data.winn
 | 6 | Forecast | 12-month outlook for opioids, naloxone and neighbourhoods |
 | 7 | Action table | Neighbourhoods ranked by forecast naloxone need |
 
-A PDF export of the report is in [powerbi/substance_abuse_dashboard.pdf](powerbi/substance_abuse_dashboard.pdf).
+A PDF export of the report is in [substance_abuse_dashboard.pdf](substance_abuse_dashboard.pdf).
 
 ## Spike method
 
